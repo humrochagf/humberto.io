@@ -46,11 +46,6 @@ params:
   themeInverseColor: "#ffffff"
   siteLogo: img/me.png
 
-  tracking:
-    rybbit:
-      src: "https://t.humberto.io/api/script.js"
-      dataSiteId: "cfa94e8b94dd"
-
   author:
     name: Humberto Rocha
     job: Developer
